@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Pure Life",
+    "brand": "Nestlé",
+    "capacity": "500ml",
+    "weight": 520,
+    "price": 20,
+    "isForHotDrinks": false,
+    "image": "https://via.placeholder.com/150?text=Pure+Life"
+  },
+  {
+    "id": 2,
+    "name": "Aquafina",
+    "brand": "PepsiCo",
+    "capacity": "1L",
+    "weight": 1050,
+    "price": 35,
+    "isForHotDrinks": false,
+    "image": "https://via.placeholder.com/150?text=Aquafina"
+  },
+  {
+    "id": 3,
+    "name": "Kinley Thermo",
+    "brand": "Coca-Cola",
+    "capacity": "750ml",
+    "weight": 780,
+    "price": 120,
+    "isForHotDrinks": true,
+    "image": "https://via.placeholder.com/150?text=Kinley+Thermo"
+  },
+  {
+    "id": 4,
+    "name": "Fresh Water",
+    "brand": "Pran",
+    "capacity": "1.5L",
+    "weight": 1550,
+    "price": 40,
+    "isForHotDrinks": false,
+    "image": "https://via.placeholder.com/150?text=Fresh+Water"
+  },
+  {
+    "id": 5,
+    "name": "Spa Steel",
+    "brand": "Spa Group",
+    "capacity": "330ml",
+    "weight": 350,
+    "price": 250,
+    "isForHotDrinks": true,
+    "image": "https://via.placeholder.com/150?text=Spa+Steel"
+  }
+]
